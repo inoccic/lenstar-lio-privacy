@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Política de Privacidade — Lenstar → Calculadoras de LIO</title>
+  <style>
+    body{font:16px/1.6 system-ui,sans-serif;color:#18202a;max-width:780px;margin:40px auto;padding:0 20px}
+    h1,h2{line-height:1.25;color:#102a43} h1{font-size:2rem} h2{margin-top:2rem;font-size:1.25rem}
+    .note{background:#eef6ff;border-left:4px solid #0d6efd;padding:12px 16px} code{background:#f2f4f7;padding:2px 4px}
+  </style>
+</head>
+<body>
+  <h1>Política de Privacidade</h1>
+  <p><strong>Lenstar → Calculadoras de LIO</strong><br>Última atualização: 16 de julho de 2026.</p>
+  <h2>Finalidade</h2>
+  <p>A extensão lê, mediante ação do usuário, relatórios de biometria Lenstar abertos localmente no Google Chrome, apresenta os valores para conferência e auxilia no preenchimento das calculadoras Barrett, TRUE-K e ESCRS.</p>
+  <h2>Dados tratados</h2>
+  <p>A extensão processa localmente o conteúdo do PDF, que pode incluir nome, data de nascimento, identificador e medidas biométricas do paciente. Esses dados são usados exclusivamente para conferência e preenchimento das calculadoras escolhidas pelo usuário.</p>
+  <div class="note"><strong>Dados de pacientes não são sincronizados.</strong> Nome, identificador e biometria permanecem somente no <code>chrome.storage.local</code> da máquina em uso.</div>
+  <h2>Armazenamento e sincronização</h2>
+  <p>Somente cadastros de médicos, modelos de LIO e preferências reutilizáveis do cirurgião usam <code>chrome.storage.sync</code>. A extensão não possui servidor próprio, não cria contas e não envia dados ao desenvolvedor.</p>
+  <p>Ao preencher as calculadoras, os dados escolhidos pelo usuário são inseridos em <code>calc.apacrs.org</code> e <code>iolcalculator.escrs.org</code>. O tratamento posterior está sujeito às políticas dos respectivos operadores.</p>
+  <h2>Compartilhamento e publicidade</h2>
+  <p>A extensão não vende dados, não exibe publicidade, não cria perfis e não permite que o desenvolvedor ou terceiros leiam exames armazenados localmente. O uso das informações limita-se à finalidade descrita e observa os requisitos de Uso Limitado da Política de Dados do Usuário da Chrome Web Store.</p>
+  <h2>Permissões</h2>
+  <ul><li><code>file:///*</code>: ler o PDF local aberto pelo usuário.</li><li><code>storage</code>: manter dados locais e sincronizar somente catálogos e preferências.</li><li>Sites das calculadoras: preencher campos após comando do usuário.</li></ul>
+  <h2>Controle e exclusão</h2>
+  <p>O usuário pode editar ou excluir médicos e LIOs na tela de conferência. A remoção da extensão apaga o armazenamento local associado. Cadastros sincronizados podem ser excluídos na extensão ou pelos controles de sincronização da conta Chrome.</p>
+  <h2>Segurança</h2>
+  <p>O PDF é processado no navegador. As bibliotecas são empacotadas localmente e a extensão não baixa nem executa código remoto.</p>
+  <h2>Contato</h2>
+  <p><a href="mailto:inoccic@gmail.com">inoccic@gmail.com</a></p>
+</body>
+</html>
